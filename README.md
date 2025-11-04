@@ -40,5 +40,6 @@ Make sure the following is installed:
 
 ## Author
 
-Developed by Abdullah Alharthi
+Developed by Abdullah Alharthi 
+
 Part of an ongoing effort to support dialectal equity in computational linguistics.LicenseMIT License. Free to use, modify, and distribute with attribution.
